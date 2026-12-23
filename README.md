@@ -1,5 +1,9 @@
 # Financial Planning & Analytics
 
+## Technical review (24 December 2026)
+
+Added two exact bridge attribution orders, bounded decimal arithmetic and gross-versus-net public budget revision evidence. **10 local tests passed.** Read the [technical review](docs/technical_review.md) for verified results, failure cases, reproduction steps and limitations.
+
 ## Public-data / public-reference case study (23 December 2026)
 
 The public study compares FY 2025–26 budget estimates and revised estimates for the three components of central expenditure, using published Government of India figures in INR crore. The initial ₹40,16,002.53 crore and revised ₹41,19,301.32 crore reconcile to their published totals; the net revision is ₹1,03,298.79 crore. These are estimates, **not actual expenditure or company profit**. The separate synthetic profit-bridge and scenario tests remain.
@@ -40,4 +44,4 @@ Management reporting, corporate finance, profitability analytics, FP&A, scenario
 ## Reproducible demonstration result
 Demo result: budget operating profit ₹49,98,000 vs actual ₹48,77,200, an unfavorable ₹1,20,800 variance. The four drivers reconcile exactly.
 
-The three unit tests included in this repository passed locally.
+See the updated test count above.
