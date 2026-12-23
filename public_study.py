@@ -19,10 +19,18 @@ def run():
     budget = sum(Decimal(x[1]) for x in DATA)
     revised = sum(Decimal(x[2]) for x in DATA)
     # Source row 1 equals the three component totals exactly.
-    assert budget == Decimal("4016002.53") and revised == Decimal("4119301.32")
+    if budget != Decimal("4016002.53") or revised != Decimal("4119301.32"):
+        raise RuntimeError("Source totals do not tie")
+    deltas=[Decimal(e["revision_crore"]) for e in entries]
+    increases=sum(v for v in deltas if v>0)
+    decreases=sum(v for v in deltas if v<0)
+    gross=increases-decreases
+    for e in entries:
+        e["gross_revision_share_pct"]=str((100*abs(Decimal(e["revision_crore"]))/gross).quantize(Decimal(".01")))
     return dict(source=SOURCE, fiscal_year="2025-26", units="INR crore", categories=entries,
                 central_expenditure_be=str(budget),central_expenditure_re=str(revised),
-                net_revision_crore=str(revised-budget), scope="Budget estimate versus revised estimate, not actual expenditure or corporate profit.")
+                gross_increases_crore=str(increases),gross_decreases_crore=str(decreases),
+                gross_absolute_revision_crore=str(gross),net_revision_crore=str(revised-budget), scope="Budget estimate versus revised estimate, not actual expenditure or corporate profit.")
 
 if __name__ == "__main__":
     print(json.dumps(run(), indent=2))
