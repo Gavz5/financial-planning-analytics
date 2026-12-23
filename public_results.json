@@ -8,25 +8,31 @@
       "budget_estimate_crore": "868096.00",
       "revised_estimate_crore": "782701.04",
       "revision_crore": "-85394.96",
-      "revision_pct": "-9.84"
+      "revision_pct": "-9.84",
+      "gross_revision_share_pct": "31.16"
     },
     {
       "category": "Central Sector Schemes",
       "budget_estimate_crore": "1621898.90",
       "revised_estimate_crore": "1637155.53",
       "revision_crore": "15256.63",
-      "revision_pct": "0.94"
+      "revision_pct": "0.94",
+      "gross_revision_share_pct": "5.57"
     },
     {
       "category": "Other Central Expenditure",
       "budget_estimate_crore": "1526007.63",
       "revised_estimate_crore": "1699444.75",
       "revision_crore": "173437.12",
-      "revision_pct": "11.37"
+      "revision_pct": "11.37",
+      "gross_revision_share_pct": "63.28"
     }
   ],
   "central_expenditure_be": "4016002.53",
   "central_expenditure_re": "4119301.32",
+  "gross_increases_crore": "188693.75",
+  "gross_decreases_crore": "-85394.96",
+  "gross_absolute_revision_crore": "274088.71",
   "net_revision_crore": "103298.79",
   "scope": "Budget estimate versus revised estimate, not actual expenditure or corporate profit."
 }
