@@ -1,0 +1,4 @@
+business_unit,budget_units,budget_price,budget_variable_cost,budget_fixed_cost,actual_units,actual_price,actual_variable_cost,actual_fixed_cost
+Digital products,12000,500,220,900000,11200,520,235,945000
+Payments services,20000,150,52,700000,21800,146,57,715000
+Advisory,420,9000,3100,1200000,450,9100,3200,1250000
