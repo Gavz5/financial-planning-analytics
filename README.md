@@ -1,6 +1,15 @@
 # Financial Planning & Analytics
 
-A reproducible FP&A case study using synthetic business-unit financial data. It explains why profitability deviates from budget and evaluates transparent volume, pricing and variable-cost scenarios.
+## Public-data / public-reference case study (23 December 2026)
+
+The public study compares FY 2025–26 budget estimates and revised estimates for the three components of central expenditure, using published Government of India figures in INR crore. The initial ₹40,16,002.53 crore and revised ₹41,19,301.32 crore reconcile to their published totals; the net revision is ₹1,03,298.79 crore. These are estimates, **not actual expenditure or company profit**. The separate synthetic profit-bridge and scenario tests remain.
+
+Reproduce: `python public_study.py`; verify: `python -m unittest discover -v`. Inspect the [published result](public_results.json) and [runner](public_study.py). 
+**Source:** [Government of India, Union Budget 2026–27 Expenditure Profile, Statement 1](https://www.indiabudget.gov.in/doc/eb/stat1.pdf), rows 1–4, FY2025–26 BE and RE total columns. Selected published numeric figures transcribed; no proprietary or employer records.
+
+
+
+A reproducible FP&A case study using synthetic business-unit financial data in the original profit model, plus a public government expenditure-revision study. It explains why profitability deviates from budget and evaluates transparent volume, pricing and variable-cost scenarios.
 
 ## Business question
 Did profit change because of volume, net selling price, variable cost or fixed overhead? Can a downside or upside operating scenario preserve contribution margin?
